@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Build
+build/
+dist/
+
+# Misc
+.DS_Store
+.env
+.env.local
+
+# Assessment Files (Move these out before final push if you want)
+Pratyush_Kumar_technical_assessment.zip
