@@ -5,7 +5,6 @@ import { BaseNode } from './BaseNode';
 export const FilterNode = ({ id, data }) => {
     const config = {
         title: 'Filter',
-        icon: '🔍',
         inputs: [
             { id: 'data', label: 'Data' },
             { id: 'condition', label: 'Condition', top: '66%' }

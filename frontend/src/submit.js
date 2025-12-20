@@ -32,17 +32,17 @@ export const SubmitButton = () => {
 
             const result = await response.json();
 
-            // Display user-friendly alert
+            // Display professional alert
             const message = `
 Pipeline Analysis Results:
-━━━━━━━━━━━━━━━━━━━━━━
-📊 Number of Nodes: ${result.num_nodes}
-🔗 Number of Edges: ${result.num_edges}
-${result.is_dag ? '✅' : '❌'} Is Valid DAG: ${result.is_dag ? 'Yes' : 'No'}
+--------------------------
+Number of Nodes: ${result.num_nodes}
+Number of Edges: ${result.num_edges}
+Is Valid DAG: ${result.is_dag ? 'Yes' : 'No'}
 
 ${result.is_dag
-                    ? '✨ Your pipeline is valid and has no cycles!'
-                    : '⚠️ Warning: Your pipeline contains cycles and is not a valid DAG.'}
+                    ? 'The pipeline is valid and has no cycles.'
+                    : 'Warning: The pipeline contains cycles and is not a valid DAG.'}
             `.trim();
 
             alert(message);

@@ -5,7 +5,6 @@ import { BaseNode } from './BaseNode';
 export const TransformNode = ({ id, data }) => {
     const config = {
         title: 'Transform',
-        icon: '⚙️',
         inputs: [
             { id: 'input', label: 'Data' }
         ],

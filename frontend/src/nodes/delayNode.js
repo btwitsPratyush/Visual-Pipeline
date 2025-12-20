@@ -5,7 +5,6 @@ import { BaseNode } from './BaseNode';
 export const DelayNode = ({ id, data }) => {
     const config = {
         title: 'Delay',
-        icon: '⏱️',
         inputs: [
             { id: 'input', label: 'Input' }
         ],

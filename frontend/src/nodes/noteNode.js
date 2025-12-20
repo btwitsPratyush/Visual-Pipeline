@@ -5,7 +5,6 @@ import { BaseNode } from './BaseNode';
 export const NoteNode = ({ id, data }) => {
     const config = {
         title: 'Note',
-        icon: '📝',
         inputs: [],
         outputs: [],
         fields: [
