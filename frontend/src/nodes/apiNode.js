@@ -5,7 +5,6 @@ import { BaseNode } from './BaseNode';
 export const APINode = ({ id, data }) => {
     const config = {
         title: 'API Call',
-        icon: '🌐',
         inputs: [
             { id: 'url', label: 'URL' },
             { id: 'body', label: 'Body', top: '66%' }

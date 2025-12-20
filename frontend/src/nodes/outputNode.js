@@ -5,7 +5,6 @@ import { BaseNode } from './BaseNode';
 export const OutputNode = ({ id, data }) => {
   const config = {
     title: 'Output',
-    icon: '📤',
     inputs: [
       { id: 'value', label: 'Input' }
     ],

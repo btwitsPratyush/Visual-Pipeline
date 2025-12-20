@@ -100,7 +100,7 @@ export const PipelineUI = () => {
 
   return (
     <>
-      <div ref={reactFlowWrapper} style={{ width: '100vw', height: '80vh', backgroundColor: '#1A202C' }}>
+      <div ref={reactFlowWrapper} style={{ width: '100vw', height: '68vh', backgroundColor: '#1A202C' }}>
         <ReactFlow
           nodes={nodes}
           edges={edges}

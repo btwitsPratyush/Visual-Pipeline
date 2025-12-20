@@ -25,7 +25,6 @@ function App() {
           justifyContent: 'center',
           gap: '12px'
         }}>
-          <span>⚡</span>
           <span>Visual Pipeline Builder</span>
         </h1>
         <p style={{

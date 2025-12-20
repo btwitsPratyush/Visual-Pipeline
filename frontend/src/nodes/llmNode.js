@@ -5,7 +5,6 @@ import { BaseNode } from './BaseNode';
 export const LLMNode = ({ id, data }) => {
   const config = {
     title: 'LLM',
-    icon: '🤖',
     inputs: [
       { id: 'system', label: 'System', top: '33%' },
       { id: 'prompt', label: 'Prompt', top: '67%' }
